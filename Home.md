@@ -43,8 +43,15 @@ Adunarea:
     1001 + 1000 = 10001
       9  +    8 =    17
 
-
 Conversia la BCD:
 
     10001 + 0110 = 00010111 => 0001 0111
     17    +    6 =       23       1    7
+
+![1 Digit BCD adder](https://github.com/b12mihai/bcd_adder/blob/master/img/1digitBCDadder.png)
+
+Circuitul va aduna `0110` dacă carry out e 1. 
+
+Pentru a realiza suma `S = A + B`, unde `A` și `B` sunt de 2 cifre, folosim circuitul de mai jos, unde un modul BCD este cel din figura de mai sus. 
+
+![2 digit BCD](https://github.com/b12mihai/bcd_adder/blob/master/img/2digitBCD.png)
