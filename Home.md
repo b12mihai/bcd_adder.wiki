@@ -1,1 +1,50 @@
-Welcome to the bcd_adder wiki!
+BCD = Binary coded decimal
+
+## Reprezentarea numerelor naturale în BCD
+
+Numerele sunt reprezentate printr-un număr fix de biți
+
+| Decimal        | BCD Encoding           |
+| ------------- |:-------------:| 
+| 0 |	0 0 0 0 |
+| 1 |	0 0 0 1 |
+| 2 |	0 0 1 0 |
+| 3 |	0 0 1 1 |
+| 4 |	0 1 0 0 |
+| 5 | 	0 1 0 1 |
+| 6 |	0 1 1 0 |
+| 7 |	0 1 1 1 |
+| 8 |	1 0 0 0 |
+| 9 |	1 0 0 1 |
+
+Pentru numere cu două cifre, reprezentarea devine simplă: 
+
+| Decimal        | BCD Encoding           |
+| ------------- |:-------------:| 
+| 10 | 0001  0000 |
+| 11 | 0001  0001 |
+| 12 | 0001 0010 |
+| 13 | 0001 0011 |
+| 14 | 0001 0100 |
+| 15 | 0001 0101 |
+| 16 | 0001 0110 |
+| 17 | 0001 0111 |
+| 18 | 0001 1000 |
+| 19 | 0001 1001 |
+
+## Circuit de însumare
+
+De ce nu poate fi folosit un sumator pe 4 biți simplu? Pentru că output-ul trebuie să fie tot reprezentare BCD, dar sumatorul pe 4 biți poate depăși "range-ul" BCD. Însumarea a două numere
+în BCD se poate face întâi în binar și apoi convertind rezultatul la BCD. Conversia se face însumând
+cu 6 atunci când rezultatul e de 5 biți și are valoare mai mare ca 9. Exemplu:
+
+Adunarea: 
+
+    1001 + 1000 = 10001
+      9  +    8 =    17
+
+
+Conversia la BCD:
+
+    10001 + 0110 = 00010111 => 0001 0111
+    17    +    6 =       23       1    7
