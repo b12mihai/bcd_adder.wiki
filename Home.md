@@ -32,7 +32,7 @@ Pentru numere cu două cifre, reprezentarea devine simplă:
 | 18 | 0001 1000 |
 | 19 | 0001 1001 |
 
-## Circuit de însumare
+## BCD Adder
 
 De ce nu poate fi folosit un sumator pe 4 biți simplu? Pentru că output-ul trebuie să fie tot reprezentare BCD, dar sumatorul pe 4 biți poate depăși "range-ul" BCD. Însumarea a două numere
 în BCD se poate face întâi în binar și apoi convertind rezultatul la BCD. Conversia se face însumând
