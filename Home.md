@@ -55,3 +55,9 @@ Circuitul va aduna `0110` dacă carry out e 1.
 Pentru a realiza suma `S = A + B`, unde `A` și `B` sunt de 2 cifre, folosim circuitul de mai jos, unde un modul BCD este cel din figura de mai sus. 
 
 ![2 digit BCD](https://github.com/b12mihai/bcd_adder/blob/master/img/2digitBCD.png)
+
+## Circuitul de însumare - Full Adder
+
+![Full Adder 1 bit](http://www.labbookpages.co.uk/teaching/evoHW/files/lab1/fullAdder.jpg)
+
+![Full Adder 4 bit](http://www.softmath.com/tutorials-3/algebra-formulas/articles_imgs/3496/princi2.gif)
