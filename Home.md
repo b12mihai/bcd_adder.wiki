@@ -58,6 +58,10 @@ Pentru a realiza suma `S = A + B`, unde `A` și `B` sunt de 2 cifre, folosim cir
 
 ## Circuitul de însumare - Full Adder
 
+### Full Adder 1 bit
+
 ![Full Adder 1 bit](http://www.labbookpages.co.uk/teaching/evoHW/files/lab1/fullAdder.jpg)
+
+### Full Adder 4 bit
 
 ![Full Adder 4 bit](http://www.softmath.com/tutorials-3/algebra-formulas/articles_imgs/3496/princi2.gif)
